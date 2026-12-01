@@ -1,0 +1,6 @@
+{
+  "name": "SHIVAM FINANCIAL AGENCY",
+  "description": "Financial advisory, loan assistance, insurance guidance, and investment support for salaried professionals, business owners, and families in Hosur, Tamil Nadu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
